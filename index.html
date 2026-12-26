@@ -307,6 +307,17 @@ footer.site .friends{flex-basis:100%}footer.site .friends a{color:var(--sun);tex
 :is(.hero,.night) :is(.btn-primary,.ticker,.ep),:is(.hero,.night) .slot:not(.on):hover,:is(.hero,.night) .slot:not(.on):focus-visible{color:var(--ink)}
 :is(.hero,.night) .btn-primary:hover{background:#ffe27a;border-color:#ffe27a}
 @media(max-width:900px){.grid100{grid-template-columns:repeat(10,minmax(0,1fr));gap:3px}} /* 手機 10 欄，席次數字才能用 20px */
+
+/* partners & countries (資料來源：樂活報名網 Sunfar2027，2026-12-26) */
+.pgroup{margin-top:56px}
+.pgroup h3{font-size:clamp(26px,2.4vw,32px);margin-bottom:22px}
+.logos{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.logos li{background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;padding:8px;min-height:120px}
+.logos img{width:100%;max-height:130px;object-fit:contain}
+.flags{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:14px}
+.flags li{background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;gap:8px;padding:14px 8px;font-weight:700;white-space:nowrap}
+.flags img{width:84px;height:56px;object-fit:contain}
+@media (max-width:560px){.logos{grid-template-columns:repeat(2,1fr);gap:8px}.logos li{min-height:88px;padding:4px}.flags{grid-template-columns:repeat(3,1fr);gap:8px}.flags img{width:64px;height:44px}}
 </style>
 </head>
 <body>
@@ -315,7 +326,7 @@ footer.site .friends{flex-basis:100%}footer.site .friends a{color:var(--sun);tex
 
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="#top">RUN FOR FUTURE <small>2027 第五屆</small></a>
+    <a class="brand" id="brandTop" href="#top">RUN FOR FUTURE <small>2027 第五屆</small></a>
     <nav aria-label="主選單">
       <ul>
         <li><a href="#idea">理念</a></li>
@@ -347,9 +358,9 @@ footer.site .friends{flex-basis:100%}footer.site .friends a{color:var(--sun);tex
       </div>
     </div>
     <aside class="hero-card" aria-label="共同發起人招募進度">
-      <div class="big"><span class="js-joined">66</span>/100</div>
+      <div class="big"><span class="js-joined">38</span>/100</div>
       <p class="cap">共同發起人已加入席次</p>
-      <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="66" aria-label="已加入 66 家"><i class="js-bar"></i></div>
+      <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="38" aria-label="已加入 38 家"><i class="js-bar"></i></div>
       <dl>
         <dt>參與費用</dt><dd>NT$60,000 ／ 每單位</dd>
         <dt>總領跑人</dt><dd>義大醫院 杜元坤院長</dd>
@@ -417,8 +428,8 @@ footer.site .friends{flex-basis:100%}footer.site .friends a{color:var(--sun);tex
         <p class="lead">每一格代表一個共同發起單位。白色是已加入的夥伴，空白的那一格，可以是你的。</p>
       </div>
       <div>
-        <p class="count"><span class="js-joined">66</span><small>/100</small></p>
-        <p class="count-cap">還有 <b class="js-left">34</b> 個席次開放中</p>
+        <p class="count"><span class="js-joined">38</span><small>/100</small></p>
+        <p class="count-cap">還有 <b class="js-left">62</b> 個席次開放中</p>
       </div>
     </div>
     <ol class="grid100" id="grid100" aria-label="100 個共同發起人席次"></ol>
@@ -426,6 +437,100 @@ footer.site .friends{flex-basis:100%}footer.site .friends a{color:var(--sun);tex
     <div class="wall-foot">
       <p>後續加入的企業，同樣是這 100 家中的重要成員。差別只在——你要不要在名單上。</p>
       <a class="btn btn-primary" href="#join">認領席次 <span class="arr" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- PARTNERS / COUNTRIES -->
+<section id="partners" aria-labelledby="h-partners">
+  <div class="wrap">
+    <p class="eyebrow">Partners</p>
+    <h2 id="h-partners">已經站上起跑線的<span class="nw">夥伴</span></h2>
+    <div class="pgroup">
+      <h3>共同發起・38 家</h3>
+      <ul class="logos">
+      <li><img src="assets/partners/f01.webp" alt="港都科技三三會" width="305" height="110" loading="lazy"></li>
+      <li><img src="assets/partners/f02.webp" alt="高雄市港都企業家協會" width="305" height="110" loading="lazy"></li>
+      <li><img src="assets/partners/f03.webp" alt="國立科學工藝博物館" width="305" height="110" loading="lazy"></li>
+      <li><img src="assets/partners/f04.webp" alt="高雄市十大傑出市民傳馨會" width="306" height="110" loading="lazy"></li>
+      <li><img src="assets/partners/f05.webp" alt="歐萊德國際" width="305" height="95" loading="lazy"></li>
+      <li><img src="assets/partners/f06.webp" alt="大田精密工業" width="305" height="95" loading="lazy"></li>
+      <li><img src="assets/partners/f07.webp" alt="天正國際" width="305" height="95" loading="lazy"></li>
+      <li><img src="assets/partners/f08.webp" alt="加高電子" width="306" height="95" loading="lazy"></li>
+      <li><img src="assets/partners/f09.webp" alt="台郡科技" width="305" height="102" loading="lazy"></li>
+      <li><img src="assets/partners/f10.webp" alt="進泰電子科技" width="305" height="102" loading="lazy"></li>
+      <li><img src="assets/partners/f11.webp" alt="榮剛材料科技" width="305" height="102" loading="lazy"></li>
+      <li><img src="assets/partners/f12.webp" alt="台鋼啦啦隊" width="306" height="102" loading="lazy"></li>
+      <li><img src="assets/partners/f13.webp" alt="瑞儀光電" width="305" height="98" loading="lazy"></li>
+      <li><img src="assets/partners/f14.webp" alt="瑞儀教育基金會" width="305" height="98" loading="lazy"></li>
+      <li><img src="assets/partners/f15.webp" alt="巴巴事業" width="305" height="98" loading="lazy"></li>
+      <li><img src="assets/partners/f16.webp" alt="元山科技工業" width="306" height="98" loading="lazy"></li>
+      <li><img src="assets/partners/f17.webp" alt="哈瑪星科技" width="305" height="102" loading="lazy"></li>
+      <li><img src="assets/partners/f18.webp" alt="華盛營建集團" width="305" height="102" loading="lazy"></li>
+      <li><img src="assets/partners/f19.webp" alt="廣美科技" width="305" height="102" loading="lazy"></li>
+      <li><img src="assets/partners/f20.webp" alt="南山產物" width="306" height="102" loading="lazy"></li>
+      <li><img src="assets/partners/f21.webp" alt="御嵿國際" width="305" height="80" loading="lazy"></li>
+      <li><img src="assets/partners/f22.webp" alt="本久科技" width="305" height="80" loading="lazy"></li>
+      <li><img src="assets/partners/f23.webp" alt="合心開發" width="305" height="80" loading="lazy"></li>
+      <li><img src="assets/partners/f24.webp" alt="奇鋐科技" width="306" height="80" loading="lazy"></li>
+      <li><img src="assets/partners/f25.webp" alt="聖暉工程" width="305" height="79" loading="lazy"></li>
+      <li><img src="assets/partners/f26.webp" alt="興田國際集團" width="305" height="79" loading="lazy"></li>
+      <li><img src="assets/partners/f27.webp" alt="馬光醫療網" width="305" height="79" loading="lazy"></li>
+      <li><img src="assets/partners/f28.webp" alt="鉅興營造" width="306" height="79" loading="lazy"></li>
+      <li><img src="assets/partners/f29.webp" alt="墾霖空調" width="305" height="76" loading="lazy"></li>
+      <li><img src="assets/partners/f30.webp" alt="順發公益運動協會" width="305" height="76" loading="lazy"></li>
+      <li><img src="assets/partners/f31.webp" alt="順發" width="305" height="76" loading="lazy"></li>
+      <li><img src="assets/partners/f32.webp" alt="新東陽" width="306" height="76" loading="lazy"></li>
+      <li><img src="assets/partners/f33.webp" alt="舊振南" width="305" height="95" loading="lazy"></li>
+      <li><img src="assets/partners/f34.webp" alt="上曜集團" width="305" height="95" loading="lazy"></li>
+      <li><img src="assets/partners/f35.webp" alt="太陽保險經紀人" width="305" height="95" loading="lazy"></li>
+      <li><img src="assets/partners/f36.webp" alt="新揚科技" width="306" height="95" loading="lazy"></li>
+      <li><img src="assets/partners/f37.webp" alt="廣佳電子" width="305" height="120" loading="lazy"></li>
+      <li><img src="assets/partners/f38.webp" alt="中華中道領導文化總會" width="305" height="120" loading="lazy"></li>
+      </ul>
+    </div>
+    <div class="pgroup">
+      <h3>共同參與・14 家<span class="nw">（陸續增加中）</span></h3>
+      <ul class="logos">
+      <li><img src="assets/partners/j01.webp" alt="和泰集團高都汽車" width="416" height="206" loading="lazy"></li>
+      <li><img src="assets/partners/j02.webp" alt="金洲海洋科技" width="408" height="206" loading="lazy"></li>
+      <li><img src="assets/partners/j03.webp" alt="強茂集團" width="409" height="206" loading="lazy"></li>
+      <li><img src="assets/partners/j04.webp" alt="大綜電腦系統" width="412" height="206" loading="lazy"></li>
+      <li><img src="assets/partners/j05.webp" alt="HomeLink" width="416" height="190" loading="lazy"></li>
+      <li><img src="assets/partners/j06.webp" alt="高雄市磐石文化藝術基金會" width="408" height="190" loading="lazy"></li>
+      <li><img src="assets/partners/j07.webp" alt="興炮工程顧問" width="409" height="190" loading="lazy"></li>
+      <li><img src="assets/partners/j08.webp" alt="法藍瓷" width="412" height="190" loading="lazy"></li>
+      <li><img src="assets/partners/j09.webp" alt="沛得適醫療輔具" width="416" height="188" loading="lazy"></li>
+      <li><img src="assets/partners/j10.webp" alt="培元科學經絡" width="408" height="188" loading="lazy"></li>
+      <li><img src="assets/partners/j11.webp" alt="United Orthopedic" width="409" height="188" loading="lazy"></li>
+      <li><img src="assets/partners/j12.webp" alt="綠然 DOMI" width="412" height="188" loading="lazy"></li>
+      <li><img src="assets/partners/j13.webp" alt="思博睿" width="416" height="193" loading="lazy"></li>
+      <li><img src="assets/partners/j14.webp" alt="穩懋半導體" width="408" height="193" loading="lazy"></li>
+      </ul>
+    </div>
+    <div class="pgroup">
+      <h3>參與國家與地區・19 個</h3>
+      <ul class="flags">
+      <li><img src="assets/flags/01.webp" alt="" width="200" height="150" loading="lazy"><span>臺灣</span></li>
+      <li><img src="assets/flags/02.webp" alt="" width="200" height="150" loading="lazy"><span>美國</span></li>
+      <li><img src="assets/flags/03.webp" alt="" width="200" height="150" loading="lazy"><span>日本</span></li>
+      <li><img src="assets/flags/04.webp" alt="" width="240" height="160" loading="lazy"><span>中國</span></li>
+      <li><img src="assets/flags/05.webp" alt="" width="160" height="96" loading="lazy"><span>德國</span></li>
+      <li><img src="assets/flags/06.webp" alt="" width="160" height="107" loading="lazy"><span>荷蘭</span></li>
+      <li><img src="assets/flags/07.webp" alt="" width="160" height="100" loading="lazy"><span>波蘭</span></li>
+      <li><img src="assets/flags/08.webp" alt="" width="160" height="107" loading="lazy"><span>韓國</span></li>
+      <li><img src="assets/flags/09.webp" alt="" width="160" height="80" loading="lazy"><span>澳洲</span></li>
+      <li><img src="assets/flags/10.webp" alt="" width="200" height="150" loading="lazy"><span>印尼</span></li>
+      <li><img src="assets/flags/11.webp" alt="" width="203" height="134" loading="lazy"><span>越南</span></li>
+      <li><img src="assets/flags/12.webp" alt="" width="240" height="160" loading="lazy"><span>泰國</span></li>
+      <li><img src="assets/flags/13.webp" alt="" width="200" height="150" loading="lazy"><span>馬來西亞</span></li>
+      <li><img src="assets/flags/14.webp" alt="" width="200" height="150" loading="lazy"><span>菲律賓</span></li>
+      <li><img src="assets/flags/15.webp" alt="" width="240" height="160" loading="lazy"><span>南非</span></li>
+      <li><img src="assets/flags/16.webp" alt="" width="240" height="160" loading="lazy"><span>新加坡</span></li>
+      <li><img src="assets/flags/17.webp" alt="" width="200" height="150" loading="lazy"><span>香港</span></li>
+      <li><img src="assets/flags/18.webp" alt="" width="240" height="160" loading="lazy"><span>澳門</span></li>
+      <li><img src="assets/flags/19.webp" alt="" width="240" height="120" loading="lazy"><span>加拿大</span></li>
+      </ul>
     </div>
   </div>
 </section>
@@ -609,7 +714,7 @@ footer.site .friends{flex-basis:100%}footer.site .friends a{color:var(--sun);tex
       </div>
       <div class="lead-card" style="margin-top:40px">
         <p class="role">發起人</p>
-        <p class="stat">本屆由40家企業及組織共同發起，其中超過20家是上市櫃公司。</p>
+        <p class="stat">本屆由38家企業及組織共同發起，其中超過20家是上市櫃公司。</p>
         <p class="who">吳錦昌</p>
         <p>Run for Future 順發×港都公益路跑發想者。</p>
       </div>
@@ -631,7 +736,7 @@ footer.site .friends{flex-basis:100%}footer.site .friends a{color:var(--sun);tex
     <div class="reveal">
       <details><summary>哪些單位可以成為共同發起人？</summary><p>公司、社團法人、協會、基金會等法人單位皆可參與。每一個單位佔 100 個席次中的一席。</p></details>
       <details><summary>NT$60,000 是贊助費嗎？</summary><p>不是。這並非贊助，而是一起做一件有意義的事情。費用涵蓋專屬《ESG 報告書・路跑篇》、多元曝光、Podcast 專訪與領跑資格，報告中也會完整揭露結餘的運用與流向。</p></details>
-      <details><summary>現在加入還來得及嗎？</summary><p>目前已有約 66 個共同發起單位。後續加入的企業仍然是這 100 家中的重要成員；但席次有限，100 家額滿即截止。</p></details>
+      <details><summary>現在加入還來得及嗎？</summary><p>目前已有 38 個共同發起單位。後續加入的企業仍然是這 100 家中的重要成員；但席次有限，100 家額滿即截止。</p></details>
       <details><summary>一定要由董事長本人領跑嗎？</summary><p>每一家企業都由最高領導者代表領跑——董事長、總經理、理事長或執行長皆可，這正是讓承諾被看見的關鍵。</p></details>
       <details><summary>員工可以一起報名嗎？</summary><p>當然可以，也非常鼓勵。建議內部以 3–5 人抽籤組隊，搭配激勵設計，並可與其他企業比團隊數、完成率、成績與創意。個人報名請至活動報名頁。</p></details>
     </div>
@@ -709,13 +814,13 @@ footer.site .friends{flex-basis:100%}footer.site .friends a{color:var(--sun);tex
   <div class="wrap">
     <div><p class="brand">RUN FOR FUTURE</p><p>為了下一代，跑出新未來・2027 第五屆順發 × 港都公益路跑</p></div>
     <p>主辦精神｜聯合公益・運動幸福<br>活動執行｜樂活資訊服務股份有限公司</p>
-    <p class="friends">友善連結｜<a href="https://event.bymyway.com/curated/rongtree/" target="_blank" rel="noopener">榮樹下</a>　<a href="https://event.bymyway.com/curated/rongtree/volunteer.html" target="_blank" rel="noopener">招募志工團隊</a>　<a href="https://event.bymyway.com/curated/social-club/#join" target="_blank" rel="noopener">真公益・企業家俱樂部</a></p>
+    <p class="friends">友善連結｜<a href="https://event.bymyway.com/curated/rongtree/" target="_blank" rel="noopener">榮樹下</a>　<a href="https://event.bymyway.com/curated/rongtree/volunteer.html" target="_blank" rel="noopener">招募志工團隊</a>　<a href="https://event.bymyway.com/curated/social-club/#join" target="_blank" rel="noopener">真公益・企業家俱樂部</a>　<a href="https://event.bymyway.com/curated/skyteam/" target="_blank" rel="noopener">顧問師天團・人才軍火庫</a></p>
   </div>
 <!-- tava-credit --><div class="tava-credit" style="display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:center;padding:14px 16px;font-size:20px;line-height:1.6;text-align:center"><span>本網頁由 <a href="https://www.tava-ai.com/" target="_blank" rel="noopener">TAVA AI</a> 製作</span><span>出品人 <a href="https://www.bymyway.com/" target="_blank" rel="noopener">大樹教練</a></span></div></footer>
 
 <script>
 (() => {
-  const JOINED = 66;            // ← 更新已加入席次數（10/14 教練：100 個席位，目前已經 66 位）
+  const JOINED = 38;            // ← 共同發起家數（依樂活報名網 Sunfar2027「共同發起」名單，2026-12-26）
   const TOTAL = 100;
   document.querySelectorAll('.js-joined').forEach(e => e.textContent = JOINED);
   document.querySelectorAll('.js-left').forEach(e => e.textContent = TOTAL - JOINED);
@@ -780,5 +885,69 @@ footer.site .friends{flex-basis:100%}footer.site .friends a{color:var(--sun);tex
 </script>
 <!-- 窄螢幕漢堡選單：連結自動複製頂部選單（2026-10-14，共用模組 /static/nav-burger.js） -->
 <script src="/static/nav-burger.js?v=1" defer data-links=".nav ul a" data-host=".nav .wrap" data-before=".nav .wrap > .btn" data-bp="1200" data-btn-bg="#eaf2fc" data-btn-fg="#0a1f3d" data-btn-ring="rgba(10,31,61,.16)" data-panel-bg="#ffffff" data-panel-fg="#0a1f3d" data-accent="#1c56b8" data-line="rgba(10,31,61,.12)" data-cta=".nav .wrap > .btn" data-cta-bp="560"></script>
+<script>
+/* 大樹網頁「不斷詞＋不留孤字」小程式（2026-11-30 軍師）
+   直接整段貼進 index.html 最後的 <script> 裡（不要外連）。CSS 另外要有：
+   .nw{white-space:nowrap}
+   做的事：網頁打開時，把「數字＋單位、括號來源、書名、引號短語、英文詞組」包成不換行，
+   再用瀏覽器中文斷詞把兩字以上的詞包成不換行（詞語不拆），再把每段文字的最後 4 個字（結尾是標點就 5 個）黏在一起，避免最後一行只剩一兩個字。 */
+(function () {
+  var PAT = /\d{4}\/\d{1,2}(?:\/\d{1,2})?|(?:全球|全台|全國|亞洲|亞太)?第\s?\d+\s?(?:名|屆|期|位|次|梯)|(?:\d+\s?(?:金|銀|銅|佳作|優選|入選)\s?){2,}|\d[\d,.]*\s?(?:年代|年|月|日|位|名|家|張|間|屆|號|歲|萬|億|元|分鐘|小時|天|週|%|％|公里|公尺|個|項|場|次|人|件|本|部|座|所|期|堂|梯|席|樓|段|巷|弄)|[（(][^（）()]{1,12}[）)]|《[^《》]{1,16}》|「[^「」]{1,10}」|[A-Za-z][A-Za-z0-9.&'’\-]*(?:\s[A-Za-z0-9][A-Za-z0-9.&'’\-]*){0,3}/g;
+  var SKIP = 'script,style,noscript,textarea,input,select,code,pre,.nw,[data-no-nw]';
+  function wrapText(node) {
+    var t = node.nodeValue; PAT.lastIndex = 0; if (!PAT.test(t)) return; PAT.lastIndex = 0;
+    var f = document.createDocumentFragment(), last = 0, m;
+    while ((m = PAT.exec(t))) {
+      if (m[0].length < 2) continue;
+      f.appendChild(document.createTextNode(t.slice(last, m.index)));
+      var s = document.createElement('span'); s.className = 'nw'; s.textContent = m[0]; f.appendChild(s);
+      last = m.index + m[0].length;
+    }
+    f.appendChild(document.createTextNode(t.slice(last)));
+    node.parentNode.replaceChild(f, node);
+  }
+  var root = document.querySelector('main') || document.body;
+  // 前置：flex／grid 的容器裡，每一段文字本來就是「一個項目」；後面會把文字切成很多小塊，會變成很多項目、中間多出間距。
+  // 所以先把這種容器底下的每段文字各包一層 span，保持原本「一段文字＝一個項目」。
+  root.querySelectorAll('*').forEach(function (el) {
+    if (el.closest(SKIP) || !/flex|grid/.test(getComputedStyle(el).display)) return;
+    [].slice.call(el.childNodes).forEach(function (c) {
+      if (c.nodeType === 3 && c.nodeValue.trim()) { var w0 = document.createElement('span'); c.parentNode.replaceChild(w0, c); w0.appendChild(c); }
+    });
+  });
+  var list = [], w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), n;
+  while ((n = w.nextNode())) if (n.nodeValue.trim() && !n.parentElement.closest(SKIP)) list.push(n);
+  list.forEach(wrapText);
+  // 段尾防孤字：p、li、h1～h4、figcaption、dd、blockquote 的最後一個文字節點
+  root.querySelectorAll('p,li,h1,h2,h3,h4,figcaption,dd,blockquote').forEach(function (el) {
+    if (el.closest(SKIP) || el.textContent.trim().length < 10) return;
+    var tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), lastNode = null, x;
+    while ((x = tw.nextNode())) if (x.nodeValue.trim() && !x.parentElement.closest('.nw')) lastNode = x;
+    if (!lastNode) return;
+    var v = lastNode.nodeValue.replace(/\s+$/, ''), k = /[，。、；：！？」』）]$/.test(v) ? 5 : 4;
+    if (v.length <= k) return;
+    var s = document.createElement('span'); s.className = 'nw'; s.textContent = v.slice(-k);
+    lastNode.nodeValue = v.slice(0, -k); lastNode.parentNode.insertBefore(s, lastNode.nextSibling);
+  });
+  // 詞語不拆（2026-12-03 加）：用瀏覽器內建中文斷詞，在「詞與詞之間」放可換行位置（<wbr>），
+  // 並對該段文字開 word-break:keep-all（只在詞與詞之間換行），所以「音樂會」「協會」不會被行尾切成兩半。
+  // 不用包成不換行的 span（實測相鄰 span 會黏成一長串、手機畫面被撐破）。瀏覽器沒有 Intl.Segmenter 時自動略過。
+  if (window.Intl && Intl.Segmenter) {
+    var st = document.createElement('style'); st.textContent = '.kz{word-break:keep-all;overflow-wrap:anywhere}'; document.head.appendChild(st);
+    var sg = new Intl.Segmenter('zh-Hant', { granularity: 'word' }), CJK = /[\u4e00-\u9fff]/;
+    var tw2 = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), L2 = [], q;
+    while ((q = tw2.nextNode())) if (CJK.test(q.nodeValue) && !q.parentElement.closest(SKIP + ',[aria-hidden="true"]')) L2.push(q);
+    L2.forEach(function (node) {
+      var f = document.createDocumentFragment(), prevWord = false, any = false;
+      for (var it of sg.segment(node.nodeValue)) {
+        var isW = it.isWordLike && CJK.test(it.segment);
+        if (isW && prevWord) { f.appendChild(document.createElement('wbr')); any = true; }
+        f.appendChild(document.createTextNode(it.segment)); prevWord = isW;
+      }
+      if (any) { var par = node.parentNode; par.replaceChild(f, node); par.classList.add('kz'); }
+    });
+  }
+})();
+</script>
 </body>
 </html>
